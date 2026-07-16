@@ -1,0 +1,178 @@
+ html {
+        font-family: sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        padding: 0;
+        margin: 0;
+      }
+      .container {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin: 1px;
+        padding: 5px;
+      }
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 2rem;
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 10px;
+      }
+      .main {
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+      }
+
+      table {
+        border-collapse: collapse;
+        border: 2px solid rgb(200 200 200);
+        letter-spacing: 1px;
+        font-size: 0.8rem;
+      }
+
+      td,
+      th {
+        border: 1px solid rgb(190 190 190);
+        padding: 10px 20px;
+      }
+
+      th {
+        background-color: rgb(235 235 235);
+      }
+
+      td {
+        text-align: center;
+      }
+
+      tr:nth-child(even) td {
+        background-color: rgb(250 250 250);
+      }
+
+      tr:nth-child(odd) td {
+        background-color: rgb(245 245 245);
+      }
+      #toggleBtn {
+        border-radius: 5px;
+        width: 60px;
+        padding: 5px;
+        border: none;
+        color: white;
+        cursor: pointer;
+      }
+      .red-button {
+        &:hover {
+          background-color: darkred;
+        }
+        background-color: red;
+      }
+      .blue-button {
+        &:hover {
+          background-color: darkblue;
+        }
+        background-color: blue;
+      }
+      dialog {
+        width: 520px;
+        height: fit-content;
+        border: none;
+        background: none;
+      }
+      .book-form {
+        background-color: #f6f7f8;
+        border: 1px solid #d6d9dc;
+        border-radius: 3px;
+
+        width: 80%;
+        padding: 50px;
+        margin: 0 0 40px 0;
+      }
+      .form-row {
+        margin-bottom: 40px;
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: column;
+        flex-wrap: wrap;
+      }
+
+      .form-row input[type="text"],
+      .form-row input[type="number"] {
+        background-color: #ffffff;
+        border: 1px solid #d6d9dc;
+        border-radius: 3px;
+        width: 100%;
+        padding: 7px;
+        font-size: 14px;
+      }
+      .form-row input[type="text"] :user-invalid,
+      .form-row input[type="number"]:user-invalid {
+        border: 1px solid #d55c5f;
+        color: #d55c5f;
+        box-shadow: none; /* Remove default red glow in Firefox */
+      }
+
+      .form-row label {
+        margin-bottom: 15px;
+      }
+      .form-row .checkbox-label {
+        margin-bottom: 0;
+      }
+      .form-row button {
+        font-size: 16px;
+        font-weight: bold;
+
+        color: #ffffff;
+        background-color: #5995da;
+
+        border: none;
+        border-radius: 3px;
+
+        padding: 10px 40px;
+        cursor: pointer;
+      }
+
+      .form-row button:hover {
+        background-color: #76aeed;
+      }
+
+      .form-row button:active {
+        background-color: #407fc7;
+      }
+      ::backdrop {
+        background-image: linear-gradient(
+          45deg,
+          magenta,
+          rebeccapurple,
+          dodgerblue,
+          green
+        );
+        opacity: 0.75;
+      }
+      .remove-btn{
+        border-radius: 5px;
+        width: 60px;
+        padding: 5px;
+        border: none;
+        color: white;
+        cursor: pointer;
+        background-color: red;
+      }
+
+      dialog + button{
+        padding: 10px;
+        font-size: 1rem;
+        font-weight: bold;
+        width: 30%;
+        align-self: center;
+        background: blue;
+        border-radius: 5px;
+        border: none;
+        color: white;
+      }

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style/style.css" />
+    <script src="./script/script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">My Library</div>
+      <dialog id="my-dialog" popover>
+        <form action="" method="post" class="book-form">
+          <div class="form-row">
+            <label for="title"
+              >Title
+              <input type="text" name="title" id="title" required autofocus />
+            </label>
+          </div>
+          <div class="form-row">
+            <label for="author"
+              >Author
+              <input type="text" name="author" id="author" required />
+            </label>
+          </div>
+          <div class="form-row">
+            <label for="pages"
+              >Pages
+              <input type="number" name="pages" id="pages" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label class="checkbox-label" for="read">
+              <input id="read" name="read" type="checkbox" />
+              <span>I already read this book.</span>
+            </label>
+          </div>
+          <div class="form-row">
+            <button type="submit" formmethod="dialog" id="submitBtn">
+              Create
+            </button>
+          </div>
+          <div class="form-row">
+            <button class="close-button" type="button">Close</button>
+          </div>
+        </form>
+      </dialog>
+      <button>New Book</button>
+      <div class="main">
+        <table>
+          <thead>
+            <tr>
+              <th>Id</th>
+              <th>Title</th>
+              <th>Author</th>
+              <th>Pages</th>
+              <th>Already Read</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
