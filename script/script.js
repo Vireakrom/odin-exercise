@@ -145,6 +145,10 @@ const author = dialog.querySelector("#author");
 const pages = dialog.querySelector("#pages");
 const read = dialog.querySelector("#read");
 
+const titleError = dialog.querySelector("#titleError");
+const authorError = dialog.querySelector("#authorError");
+const pageError = dialog.querySelector("#pageError");
+
 // "Show the dialog" button opens the dialog modally
 showButton.addEventListener("click", () => {
   dialog.showModal();
@@ -156,8 +160,25 @@ closeButton.addEventListener("click", () => {
 });
 
 submitBtn.addEventListener("click", (event) => {
-  event.preventDefault(); // We don't want to submit this fake form
+  event.preventDefault();
   if (title.value == "" || author.value == "" || pages.value == "") {
+    if (title.value === "") {
+      titleError.textContent = "Title is require *";
+    } else {
+      titleError.textContent = "";
+    }
+    if (pages.value === "") {
+      pageError.textContent = "Page is require *";
+    } else {
+      pageError.textContent = "";
+    }
+    if (author.value === "") {
+      authorError.textContent = "Author is require *";
+    } else {
+      authorError.textContent = "";
+    }
+
+    return;
   } else {
     addBookToLibrary(
       crypto.randomUUID(),
@@ -167,7 +188,14 @@ submitBtn.addEventListener("click", (event) => {
       read.checked,
     );
     displayBooks(myLibrary);
+    clearInput();
   }
 
   dialog.close();
 });
+
+function clearInput() {
+  title.value = "";
+  pages.value = "";
+  author.value = "";
+}

@@ -176,3 +176,7 @@
         border: none;
         color: white;
       }
+
+      .error{
+        color: red;
+      }

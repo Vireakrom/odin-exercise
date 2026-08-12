@@ -11,23 +11,26 @@
     <div class="container">
       <div class="header">My Library</div>
       <dialog id="my-dialog" popover>
-        <form action="" method="post" class="book-form">
+        <form action="" method="post" class="book-form" novalidate>
           <div class="form-row">
             <label for="title"
               >Title
               <input type="text" name="title" id="title" required autofocus />
+              <span class="error" id="titleError" aria-live="polite"></span>
             </label>
           </div>
           <div class="form-row">
             <label for="author"
               >Author
               <input type="text" name="author" id="author" required />
+              <span class="error" id="authorError" aria-live="polite"></span>
             </label>
           </div>
           <div class="form-row">
             <label for="pages"
               >Pages
               <input type="number" name="pages" id="pages" required />
+              <span class="error" id="pageError" aria-live="polite"></span>
             </label>
           </div>
 
